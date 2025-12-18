@@ -1,0 +1,108 @@
+@theme {
+  --color-primary: #f8f9fa; /* Soft white / metallic white */
+  --color-secondary: #e5e7eb; /* Light gray / silver */
+  --color-accent: #0ea5e9; /* Ice blue */
+  --color-accent-alt: #1e293b; /* Charcoal black */
+  --color-text: #1f2937; /* Charcoal for text */
+  --color-text-light: #6b7280; /* Light gray for secondary text */
+}
+
+@layer base {
+  :root {
+    --primary: #ffffff; /* White */
+    --secondary: #e5e7eb; /* Soft silver gray */
+    --text: #1f2937; /* Charcoal */
+    --text-light: #6b7280; /* Light gray for secondary text */
+    --accent: #cfd9df; /* Ice silver blue */
+    --border: #d1d5db; /* Border */
+    --shadow-soft: rgba(229, 231, 235, 0.1);
+    --shadow-soft-hover: rgba(229, 231, 235, 0.2);
+    --gradient-silver: linear-gradient(135deg, #e5e7eb 0%, #d1d5db 100%);
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Inter', 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: var(--text);
+    background-color: var(--primary);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    margin-bottom: 1rem;
+    letter-spacing: 0.05em; /* Letter spacing for luxury feel */
+  }
+
+  p {
+    font-family: 'Lato', sans-serif;
+    color: var(--text-light);
+    line-height: 1.7;
+  }
+
+  a {
+    text-decoration: none;
+    color: var(--primary);
+    transition: color 0.3s ease;
+  }
+
+  a:hover {
+    color: var(--accent);
+  }
+
+  button {
+    font-family: 'Inter', 'Poppins', sans-serif;
+    font-weight: 600;
+    border: none;
+    border-radius: 50px; /* Rounded buttons */
+    padding: 12px 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background: var(--gradient-silver); /* Subtle gradient silver background */
+    color: var(--text);
+    box-shadow: 0 4px 15px var(--shadow-soft);
+  }
+
+  button:hover {
+    background: var(--secondary); /* Hover: dark silver shade */
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px var(--shadow-soft-hover);
+    animation: shimmer 1.5s ease-in-out infinite;
+  }
+
+  @keyframes shimmer {
+    0% {
+      background-position: -200% 0;
+    }
+    100% {
+      background-position: 200% 0;
+    }
+  }
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  .section {
+    padding: 80px 0;
+  }
+
+  @media (max-width: 768px) {
+    .section {
+      padding: 60px 0;
+    }
+
+    .container {
+      padding: 0 15px;
+    }
+  }
+}

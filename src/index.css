@@ -1,0 +1,18 @@
+@import './custom.css';
+
+@import "tailwindcss";
+
+:root {
+  --color-primary: #ffffff;
+  --color-secondary: #e5e7eb;
+  --color-text: #1f2937;
+  --color-accent: #cfd9df;
+  --color-accent-alt: #9ca3af;
+  --color-background: #ffffff;
+  --color-background-alt: #f9fafb;
+  --color-text-light: #6b7280;
+  --shadow-soft: 0 4px 15px rgba(229, 231, 235, 0.1);
+  --shadow-soft-hover: 0 6px 20px rgba(229, 231, 235, 0.2);
+  --font-family-serif: 'Playfair Display', serif;
+  --font-family-sans: 'Inter', 'Poppins', sans-serif;
+}

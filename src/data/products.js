@@ -1,0 +1,10 @@
+export const products = [
+  { id: 1, name: 'Elegant Silver Ring', price: '$89.99', image: 'https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=400&h=400&fit=crop&crop=center', rating: 5, description: 'Beautiful sterling silver ring with intricate design.', category: 'rings' },
+  { id: 2, name: 'Delicate Necklace', price: '$129.99', image: 'https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=400&h=400&fit=crop&crop=center', rating: 5, description: 'Elegant necklace perfect for any occasion.', category: 'necklaces' },
+  { id: 3, name: 'Silver Bracelet', price: '$79.99', image: 'https://images.unsplash.com/photo-1611652022419-52c945a68d19?w=400&h=400&fit=crop&crop=center', rating: 4, description: 'Stylish bracelet that complements any outfit.', category: 'bracelets' },
+  { id: 4, name: 'Silver Anklet', price: '$59.99', image: 'https://images.unsplash.com/photo-1602173574767-37ac01994b2a?w=400&h=400&fit=crop&crop=center', rating: 5, description: 'Delicate silver anklet for a touch of elegance.', category: 'anklets' },
+  { id: 5, name: 'Silver Earrings', price: '$49.99', image: 'https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=400&h=400&fit=crop&crop=center', rating: 4, description: 'Classic silver earrings for everyday wear.', category: 'earrings' },
+  { id: 6, name: 'Silver Pendant', price: '$69.99', image: 'https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=400&h=400&fit=crop&crop=center', rating: 5, description: 'Beautiful silver pendant with gemstone.', category: 'necklaces' },
+  { id: 7, name: 'Silver Bangle', price: '$99.99', image: 'https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=400&h=400&fit=crop&crop=center', rating: 4, description: 'Elegant silver bangle bracelet.', category: 'bracelets' },
+  { id: 8, name: 'Silver Chain', price: '$119.99', image: 'https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=400&h=400&fit=crop&crop=center', rating: 5, description: 'Premium silver chain necklace.', category: 'necklaces' },
+]
